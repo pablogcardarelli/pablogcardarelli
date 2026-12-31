@@ -1,31 +1,23 @@
 # Pablo Garcia-Cardarelli
 
-Telecommunications engineer and Ph.D. candidate at Tecnun - University of Navarra, working on chipless RFID systems, passive RF sensors, and digital signal processing.  
-My research focuses on low-cost, hardware-based sensing for industrial and IoT applications, combining antenna design, circuit and PCB development, and FPGA implementation. I'm especially interested in **wearable systems**, **wireless monitoring**, and **experimental hardware prototyping**.
+Telecommunications engineer and PhD candidate at **Tecnun, University of Navarra** in Spain.
 
----
+[Google Scholar](https://scholar.google.com/citations?user=qnEwuk8AAAAJ&hl=es) · [LinkedIn](https://www.linkedin.com/in/pablogcardarelli) · [Email](mailto:pablogcardarelli@gmail.com)
 
-### Areas of Work
+## How much can we learn from the signal a passive tag reflects?
 
-- Antenna and tag design for chipless RFID and wireless sensing
-- Embedded electronics and PCB development
-- Signal processing with Python and MATLAB
-- System integration and experimental validation
+That question drives my research on **chipless RFID and passive RF sensors**. I study how a tag’s physical design shapes its radio response and how to extract a useful measurement from that response. My goal is to make wireless monitoring affordable for industrial and IoT applications. I’m particularly interested in wearable sensors.
 
----
+I like working on both sides of the wireless link, from designing the tag to processing the signal that comes back.
 
-### Experience
+- **Antennas and tags** — I design antennas and chipless RFID tags, then measure how they respond to radio waves.
+- **Electronics** — I design circuits and PCBs, build prototypes, and test the complete sensing system.
+- **Signal processing** — I analyze measurements in Python and MATLAB and implement signal processing algorithms on FPGAs.
 
-- **Tecnun - University of Navarra (Spain)** – Ph.D. research in chipless RFID and sensing systems  
-- **Fraunhofer IIS (Germany)** – GNSS signal processing modules on FPGA  
-- **MIT Auto-ID Labs (USA)** – Research stay in chipless RFID technologies
+## Research and engineering experience
 
----
-
-### Contact
-
-- 📫 [pablogcardarelli@gmail.com](mailto:pablogcardarelli@gmail.com)  
-- 🌐 [LinkedIn](https://www.linkedin.com/in/pablogcardarelli)  
-- 📄 [Google Scholar](https://scholar.google.com/citations?user=qnEwuk8AAAAJ&hl=es)
-
----
+| Institution | Work |
+| --- | --- |
+| **Tecnun, University of Navarra** · Spain | Doctoral research on chipless RFID and passive wireless sensing |
+| **MIT Auto-ID Labs** · USA | Research stay focused on chipless RFID |
+| **Fraunhofer IIS** · Germany | FPGA implementation of signal processing modules for GNSS receivers |
