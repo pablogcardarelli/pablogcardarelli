@@ -1,12 +1,12 @@
 # Pablo Garcia-Cardarelli
 
-I'm a telecommunications engineer and PhD candidate at Tecnun, University of Navarra. I work on RF systems, embedded electronics and digital signal processing.
+I'm a telecommunications engineer at Cajal. I earned my PhD at the University of Navarra.
 
-I design antennas and PCBs, implement signal processing algorithms on FPGAs and use Python and MATLAB to analyze experimental data.
+My work covers RF systems, embedded electronics and digital signal processing. I design antennas and PCBs, implement signal processing algorithms on FPGAs and use Python and MATLAB to analyze experimental data.
 
 ### Research and engineering experience
 
-- **Tecnun, University of Navarra** (Spain) — Passive RF sensors and chipless RFID
+- **Tecnun, University of Navarra** (Spain) — Doctoral research on passive RF sensors and chipless RFID
 - **Fraunhofer IIS** (Germany) — FPGA implementation of GNSS signal processing modules
 - **MIT Auto-ID Labs** (USA) — Research stay in RFID systems
 
